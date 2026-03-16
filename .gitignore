@@ -1,0 +1,63 @@
+# Project Zomboid Server Files to Ignore
+
+# Java Runtime Environment
+jre64/
+
+# Log files
+*.log
+hs_err_*.log
+replay_*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# System files
+*.dll
+*.exe
+
+# Steam files
+steam_api64.dll
+steam_api64.rne
+steam_appid.txt
+steam_emu.ini
+
+# Backup files
+*.bak
+*.backup
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Game data files that shouldn't be in repo
+*.sav
+*.db
+*.sqlite
+
+# Media files (too large for git)
+media/
+launcher/
+
+# Binary files
+*.class
+*.jar
+
+# Configuration files that contain sensitive data
+*.key
+*.pem
+*.crt
+
+# Windows specific
+*.lnk"jre64/lib/modules" 
+"media/binary.dat" 
