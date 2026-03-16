@@ -1,4 +1,4 @@
-# 🚀 GitHub Issues Creation Script
+🚀 GitHub Issues Creation Script
 
 ## 📋 Instructions for Using Kanpilot Extension
 
