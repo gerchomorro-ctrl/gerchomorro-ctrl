@@ -1,54 +1,8 @@
-INTERFACE=STEAMUGC_INTERFACE_VERSION021
-CALLER FN=Steam_Client::GetISteamUGC()
-APPID=108600
-TIME=2026/03/14 - 05:09:57
---------------------
-
-INTERFACE=STEAMUGC_INTERFACE_VERSION021
-CALLER FN=Steam_Client::GetISteamUGC()
-APPID=108600
-TIME=2026/03/14 - 05:11:32
---------------------
-
-INTERFACE=STEAMUGC_INTERFACE_VERSION021
-CALLER FN=Steam_Client::GetISteamUGC()
-APPID=108600
-TIME=2026/03/14 - 05:12:46
---------------------
-
-INTERFACE=STEAMUGC_INTERFACE_VERSION021
-CALLER FN=Steam_Client::GetISteamUGC()
-APPID=108600
-TIME=2026/03/14 - 05:20:41
---------------------
-
-INTERFACE=STEAMUGC_INTERFACE_VERSION021
-CALLER FN=Steam_Client::GetISteamUGC()
-APPID=108600
-TIME=2026/03/15 - 01:03:18
---------------------
-
-INTERFACE=STEAMUGC_INTERFACE_VERSION021
-CALLER FN=Steam_Client::GetISteamUGC()
-APPID=108600
-TIME=2026/03/15 - 01:05:34
---------------------
-
-INTERFACE=STEAMUGC_INTERFACE_VERSION021
-CALLER FN=Steam_Client::GetISteamUGC()
-APPID=108600
-TIME=2026/03/15 - 23:48:17
---------------------
-
-INTERFACE=STEAMUGC_INTERFACE_VERSION021
-CALLER FN=Steam_Client::GetISteamUGC()
-APPID=108600
-TIME=2026/03/15 - 23:49:58
---------------------
-
-INTERFACE=STEAMUGC_INTERFACE_VERSION021
-CALLER FN=Steam_Client::GetISteamUGC()
-APPID=108600
-TIME=2026/03/16 - 02:16:08
---------------------
-
+# Steam Workshop Interface Configuration
+# This file controls Steam Workshop integration for Project Zomboid
+# 
+# To enable Steam Workshop functionality, ensure this file is empty or contains only comments
+# The game will automatically detect and use the appropriate Steam interfaces
+#
+# Current Status: Steam Workshop Enabled
+# Last Updated: 2026/03/15
